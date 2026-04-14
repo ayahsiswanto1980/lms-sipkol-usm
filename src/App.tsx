@@ -371,10 +371,24 @@ export default function App() {
                   Rekomendasi platform AI untuk membantu Anda membangun aplikasi dan antarmuka dengan lebih cepat.
                 </p>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {aiTools.map((tool, idx) => (
-                  <ToolCard key={idx} tool={tool} />
-                ))}
+              <div className="space-y-10">
+                <div>
+                  <h3 className="text-xl font-bold text-gray-900 mb-4 border-b border-gray-200 pb-2">Konsultan & Arsitek AI</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {aiTools.slice(0, 2).map((tool, idx) => (
+                      <ToolCard key={idx} tool={tool} />
+                    ))}
+                  </div>
+                </div>
+                
+                <div>
+                  <h3 className="text-xl font-bold text-gray-900 mb-4 border-b border-gray-200 pb-2">AI Code Generator & Platform</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {aiTools.slice(2).map((tool, idx) => (
+                      <ToolCard key={idx} tool={tool} />
+                    ))}
+                  </div>
+                </div>
               </div>
             </motion.div>
           )}
